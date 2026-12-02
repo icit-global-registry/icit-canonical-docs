@@ -1,5 +1,5 @@
 # The Iweology Evolution Matrix
-![Iweology Matrix](IWEOLOGY%20MATRIX.jpeg.jpg)
+![Iweology Governance Matrix](IWEOLOGY%20GOVERNANCE20%MATRIX.png)
 
 ### A Sovereign Framework for Human Calibration // The Iweology Project
 
