@@ -1,5 +1,6 @@
 # The Iweology Evolution Matrix
-![Iweology Governance Matrix](IWEOLOGY%20GOVERNANCE20%MATRIX.png)
+![Iweology Governance Matrix — Deterministic Mechanics to Institutional Stewardship](https://githubusercontent.com)
+
 
 ### A Sovereign Framework for Human Calibration // The Iweology Project
 
